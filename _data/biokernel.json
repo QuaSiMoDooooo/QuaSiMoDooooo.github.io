@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "BioReason-Pro 2：利用模型可解释性增强多模态生物学推理",
+    "url": "https://mp.weixin.qq.com/s/d_Usu71qLkTZuPtX_BlZwA",
+    "categories": [
+      "LLM"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "文献分享 bioRxiv | BioReason-Pro：融合生物学基础模型与大语言模型，实现蛋白质功能预测与机制推理",
+    "url": "https://mp.weixin.qq.com/s/5YBCtphXLMqBoCiiu3slUg",
+    "categories": [
+      "LLM"
+    ]
+  },
+  {
     "date": "2026-11-28",
     "title": "文献分享 NeurIPS | BioReason：融合DNA基础模型与大语言模型，实现多模态生物学机制推理",
     "url": "https://mp.weixin.qq.com/s/NV4OOVsGhmXg6r7G0cVA-w",
