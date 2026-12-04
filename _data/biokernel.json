@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "OpenScientist：从科研问答到自主科研，构建开放式 Agentic AI Co-scientist",
+    "url": "https://mp.weixin.qq.com/s/iR9ijIWLyJb_6YCUwK5GUQ",
+    "categories": [
+      "Agent"
+    ]
+  },
+  {
     "date": "2026-12-01",
     "title": "BioReason-Pro 2：利用模型可解释性增强多模态生物学推理",
     "url": "https://mp.weixin.qq.com/s/d_Usu71qLkTZuPtX_BlZwA",
@@ -375,6 +383,3 @@
     ]
   }
 ]
-
-
-
