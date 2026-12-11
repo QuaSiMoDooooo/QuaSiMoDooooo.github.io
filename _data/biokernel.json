@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "文献分享 NC | EmulatRx：融合知识图谱、真实世界数据与多智能体协作的临床科研框架",
+    "url": "https://mp.weixin.qq.com/s/P7cRtqxKE2izL-TkVj9edw",
+    "categories": [
+      "Agent"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "文献分享 Cell Genomics | 利用单分子纳米孔测序直接检测 RNA 修饰与二级结构",
+    "url": "https://mp.weixin.qq.com/s/mtKhLMoZpq0l85riTTyyPA",
+    "categories": [
+      "Nanopore检测RNA修饰"
+    ]
+  },
+  {
     "date": "2026-12-08",
     "title": "Co-Scientist：让 AI 从科研辅助走向自主科学假设发现",
     "url": "https://mp.weixin.qq.com/s/_6s84KcmecyhQAtGJnFzOg",
