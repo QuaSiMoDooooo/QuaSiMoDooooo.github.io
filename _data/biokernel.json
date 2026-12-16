@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "文献分享 NBT | RhoAgent：融合扩散生成模型与虚拟科学家，实现可编程功能性 RNA 设计",
+    "url": "https://mp.weixin.qq.com/s/U8ZiKXtsmE7uV3YX30rLJA",
+    "categories": [
+      "Agent"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "文献分享 NC | Nanocompore：基于纳米孔直接 RNA 测序的 RNA 修饰检测与单分子分析",
+    "url": "https://mp.weixin.qq.com/s/3rzCE9idlj2i67rvqLzASw",
+    "categories": [
+      "Nanopore检测RNA修饰"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "文献分享 NC | EmulatRx：融合知识图谱、真实世界数据与多智能体协作的临床科研框架",
     "url": "https://mp.weixin.qq.com/s/P7cRtqxKE2izL-TkVj9edw",
