@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "从零理解 EM 算法：从最大似然估计到细胞分类与 RNA-seq Reads 分配",
+    "url": "https://mp.weixin.qq.com/s/0Wl2XyQk4SBoXtUTU15iVw",
+    "categories": [
+      "Algorithm"
+    ]
+  },
+  {
     "date": "2026-12-16",
     "title": "文献分享 NBT | RhoAgent：融合扩散生成模型与虚拟科学家，实现可编程功能性 RNA 设计",
     "url": "https://mp.weixin.qq.com/s/U8ZiKXtsmE7uV3YX30rLJA",
@@ -306,7 +314,7 @@
   {
     "date": "2025-12-06",
     "title": "Transformer-encoder模型简单实现和注意力可视化",
-    "url": "https://mp.weixin.qq.com/s/52xy9ykhAKJcIlTCzNTm6Q",
+    "url": "https://mp.weixin.qq.com/s/V1UkMHOBvQi5T_n3-HV_Xw",
     "categories": [
       "DL深度学习"
     ]
